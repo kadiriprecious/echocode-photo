@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Front-End Demo</title>
+    <link rel="stylesheet" href="./style/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <img src="./img/logo.png" alt="Logo" class="logo" />
+
+      <!-- Desktop nav links -->
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="./page/about.html">About</a>
+        <a href="./page/services.html">Services</a>
+        <a href="./page/gallery.html">Gallery</a>
+        <a href="./page/contact.html">Contact</a>
+      </div>
+
+      <!-- Hamburger icon -->
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <!-- Sidebar for small screens -->
+      <div class="sidebar" id="sidebar">
+        <a href="index.html">Home</a>
+        <a href="./page/about.html">About</a>
+        <a href="./page/services.html">Services</a>
+        <a href="./page/gallery.html">Gallery</a>
+        <a href="./page/contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <!-- Right side overlay -->
+    <div class="overlay-bg"></div>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Moody Portraits & Nature</h1>
+        <p>Where emotions meets light and silence speaks in colors.</p>
+        <a href="gallery.html#worksGrid">View My Work</a>
+      </div>
+    </section>
+    <!-------- featured  section-------->
+    <section class="featured-section">
+      <div class="wrap feature-intro">
+        <h2>Featured Works</h2>
+        <p class="muted">
+          A small selection of portraits and landscapes — click to view larger
+          or explore the full portfolio.
+        </p>
+      </div>
+
+      <div class="wrap">
+        <div class="works-grid" id="worksGrid">
+          
+          <div class="work-card">
+            <button
+              class="work-btn"
+              data-large="img/gallery/large-1.jpg"
+              aria-label="Open image 1"
+            >
+              <img
+                src="./img/moodygirl.jpeg"
+                alt="Moody portrait 1"
+                loading="lazy"
+              />
+              <div class="card-caption">beauty Thoughts</div>
+            </button>
+          </div>
+
+          <div class="work-card">
+            <button
+              class="work-btn"
+              data-large="img/gallery/large-2.jpg"
+              aria-label="Open image 2"
+            >
+              <img
+                src="./img/nature10.jpeg"
+                alt="Foggy forest 01"
+                loading="lazy"
+              />
+              <div class="card-caption">Foggy forest</div>
+            </button>
+          </div>
+
+          <div class="work-card">
+            <button
+              class="work-btn"
+              data-large="img/gallery/large-3.jpg"
+              aria-label="Open image 3"
+            >
+              <img
+                src="./img/coupleinforest.jpeg"
+                alt="Couple in woods"
+                loading="lazy"
+              />
+              <div class="card-caption">Couple in the woods</div>
+            </button>
+          </div>
+
+          <div class="work-card">
+            <button
+              class="work-btn"
+              data-large="img/gallery/large-4.jpg"
+              aria-label="Open image 4"
+            >
+              <img src="./img/nature2.jpeg" alt="Sunset" loading="lazy" />
+              <div class="card-caption">sunset</div>
+            </button>
+          </div>
+
+          <div class="work-card">
+            <button
+              class="work-btn"
+              data-large="img/gallery/large-5.jpg"
+              aria-label="Open image 5"
+            >
+              <img src="./img/baby4.jpeg" alt="baby" loading="lazy" />
+              <div class="card-caption">Smiling Baby</div>
+            </button>
+          </div>
+
+          <div class="work-card">
+            <button
+              class="work-btn"
+              data-large="img/gallery/large-6.jpg"
+              aria-label="Open image 6"
+            >
+              <img
+                src="./img/moodyman.jpeg"
+                alt="Hands and candle"
+                loading="lazy"
+              />
+              <div class="card-caption">Thoughts</div>
+            </button>
+          </div>
+        </div>
+
+        <div class="center-cta">
+          <a class="btn-primary" href="gallery.html">View My Gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <!-------- Booking CTA bar ------->
+    <section class="cta-bar">
+      <div class="wrap">
+        <div class="cta-text">Available for commissions & editorial work.</div>
+        <a class="btn-secondary" href="contact.html">Book a Session</a>
+      </div>
+    </section>
+
+    <!--------- Footer ------->
+    <footer class="site-footer" role="contentinfo">
+      <div class="wrap footer-inner">
+        <div class="footer-left">
+          <div class="brand-footer">EchoCode</div>
+          <div class="copyright">
+            © <span id="yearFooter"></span> EchoCode
+          </div>
+          <div class="image-source">
+            Images sourced from
+            <a
+              href="https://unsplash.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Unsplash</a
+            >
+          </div>
+        </div>
+
+        <div class="footer-center">
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+          <div class="socials" aria-label="Social links">
+            <a href="#" aria-label="Instagram" rel="noopener noreferrer"
+              >Instagram</a
+            >
+            <a href="mailto:you@yourdomain.com" aria-label="Email">Email</a>
+          </div>
+        </div>
+
+        <div class="footer-right">
+          <form
+            id="footer-signup"
+            class="footer-signup"
+            aria-label="Join mailing list"
+          >
+            <label for="fs-email" class="sr-only">Email</label>
+            <input
+              id="fs-email"
+              name="email"
+              type="email"
+              placeholder="Your email (optional)"
+              aria-label="Your email"
+            />
+            <button type="submit" class="btn-signup">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="wrap footer-bottom" aria-hidden="true">
+        <small class="small-note"
+          >Crafted in light and shadow • Designed by EchoCode</small
+        >
+      </div>
+    </footer>
+
+    <!---------- Lightbox --------->
+    <div
+      id="lightboxModal"
+      class="lightbox-modal"
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Image preview"
+    >
+      <button id="lbClose" class="lb-close" aria-label="Close">✕</button>
+      <img id="lbImage" src="" alt="" />
+      <div id="lbCaption" class="lb-caption"></div>
+    </div>
+
+    <!------- Back-to-top --------->
+    <button
+      id="back-to-top"
+      class="back-to-top"
+      aria-label="Back to top"
+      title="Back to top"
+    >
+      ↑
+    </button>
+    <script src="./script.js"></script>
+  </body>
+</html>

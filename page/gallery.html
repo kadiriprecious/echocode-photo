@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Front-End Demo</title>
+    <link rel="stylesheet" href="../style/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <img src="../img/logo.png" alt="Logo" class="logo" />
+
+      <!-- Desktop nav links -->
+      <div class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <!-- Hamburger icon -->
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <!-- Sidebar for small screens -->
+      <div class="sidebar" id="sidebar">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <!-- Right side overlay -->
+    <div class="overlay-bg"></div>
+    <div class="gallery-grid" id="gallery-grid">
+      <div
+        class="card"
+        data-full="../img/moodygirl3.jpeg"
+        data-caption="Moody portrait of a woman in soft forest light"
+      >
+        <img
+          loading="lazy"
+          src="../img/moodygirl3.jpeg"
+          alt="Moody portrait of a woman"
+        />
+        <div class="caption">moody-portrait-01</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/moodyman.jpeg"
+        data-caption="Low-light portrait of a man looking away — reflective and atmospheric"
+      >
+        <img
+          loading="lazy"
+          src="../img/moodyman.jpeg"
+          alt="Low-light portrait of a man"
+        />
+        <div class="caption">moody-portrait-02</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/moodygirl.jpeg"
+        data-caption="Black and white portrait with strong shadows — expressive, dramatic mood"
+      >
+        <img
+          loading="lazy"
+          src="../img/moodygirl.jpeg"
+          alt="Black and white portrait with strong shadows"
+        />
+        <div class="caption">moody-portrait-03</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/moodygirl2.jpeg"
+        data-caption="Portrait of a woman with wind-tousled hair in twilight — quiet strength"
+      >
+        <img
+          loading="lazy"
+          src="../img/moodygirl2.jpeg"
+          alt="Portrait of a woman with wind-tousled hair"
+        />
+        <div class="caption">moody-portrait-04</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/nature17.jpeg"
+        data-caption="Snowy outdoor candid portrait of a land"
+      >
+        <img
+          loading="lazy"
+          src="../img/nature17.jpeg"
+          alt="Snowy outdoor candid portrait of a land"
+        />
+        <div class="caption">moody-portrait-05</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/nature21.jpeg"
+        data-caption="Silhouette portrait against a cloudy sky — mysterious and cinematic"
+      >
+        <img
+          loading="lazy"
+          src="../img/nature21.jpeg"
+          alt="Silhouette portrait sky-gazing"
+        />
+        <div class="caption">moody-portrait-06</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/nature16.jpeg"
+        data-caption="Portrait of a mountain covered with snow"
+      >
+        <img
+          loading="lazy"
+          src="../img/nature16.jpeg"
+          alt="Portrait of a mountain covered with snow"
+        />
+        <div class="caption">moody-portrait-07</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/nature14.jpeg"
+        data-caption="A portrait of mountain, mist, road, sunlight, clouds"
+      >
+        <img
+          loading="lazy"
+          src="../img/nature14.jpeg"
+          alt="A portrait of mountain, mist, road, sunlight, clouds"
+        />
+        <div class="caption">moody-portrait-08</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/couple.jpeg"
+        data-caption="Portrait of two lovers sharing a quiet laugh — intimate lifestyle moment"
+      >
+        <img
+          loading="lazy"
+          src="../img/couple.jpeg"
+          alt="Portrait of two lovers sharing a quiet laugh"
+        />
+        <div class="caption">moody-portrait-09</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/babycrying.jpeg"
+        data-caption="A crying baby"
+      >
+        <img
+          loading="lazy"
+          src="../img/babycrying.jpeg"
+          alt="A crying new born"
+        />
+        <div class="caption">moody-portrait-10</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/moodyman2.jpeg"
+        data-caption="Black and white portrait with high contrast — raw emotion"
+      >
+        <img
+          loading="lazy"
+          src="../img/moodyman2.jpeg"
+          alt="Black and white portrait with high contrast"
+        />
+        <div class="caption">moody-portrait-11</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/nature23.jpeg"
+        data-caption="Portrait of  sunset reflecting on water with a single tree in sight"
+      >
+        <img
+          loading="lazy"
+          src="../img/nature23.jpeg"
+          alt="A demonstrating of Gods marvelousness"
+        />
+        <div class="caption">moody-portrait-12</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/nature22.jpeg"
+        data-caption="Portrait of water close view"
+      >
+        <img
+          loading="lazy"
+          src="../img/nature22.jpeg"
+          alt="Portrait of water close view"
+        />
+        <div class="caption">moody-portrait-13</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/coupleinsnow.jpeg"
+        data-caption="Portrait of a couple holding hands in the snow — quiet romance"
+      >
+        <img
+          loading="lazy"
+          src="../img/coupleinsnow.jpeg"
+          alt="Portrait of a couple holding hands in the snow"
+        />
+        <div class="caption">moody-portrait-14</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/nature20.jpeg"
+        data-caption="Rain dropping from leaves on the tree"
+      >
+        <img
+          loading="lazy"
+          src="../img/nature20.jpeg"
+          alt="Rain dropping from leaves on the tree"
+        />
+        <div class="caption">moody-portrait-15</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/nature15.jpeg"
+        data-caption="Portrait of sunset on water, clouds, fine sand and stone"
+      >
+        <img
+          loading="lazy"
+          src="../img/nature15.jpeg"
+          alt="Portrait of sunset on water, clouds, fine sand and stone""
+        />
+        <div class="caption">moody-portrait-16</div>
+      </div>
+
+      <div class="card" data-full="../img/nature13.jpeg" data-caption="Flowers">
+        <img
+          loading="lazy"
+          src="../img/nature13.jpeg"
+          alt="Flowers"
+        />
+        <div class="caption">moody-portrait-17</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/baby5years.jpeg"
+        data-caption="Portrait of a child in muted tones — gentle, reflective innocence"
+      >
+        <img
+          loading="lazy"
+          src="../img/baby5years.jpeg"
+          alt="Portrait of a child in muted tones"
+        />
+        <div class="caption">moody-portrait-18</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/nature12.jpeg"
+        data-caption="Mountain that looks like ice"
+      >
+        <img
+          loading="lazy"
+          src="../img/nature12.jpeg"
+          alt="Mountain that looks like ice"
+        />
+        <div class="caption">moody-potrait-19</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/coupleeyesclose.jpeg"
+        data-caption="Couple embraced from behind while sitting with eyes closed"
+      >
+        <img
+          loading="lazy"
+          src="../img/coupleeyesclose.jpeg"
+          alt="Couple embrace"
+        />
+        <div class="caption">moody-potrait-20</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/nature11.jpeg"
+        data-caption="Fine water"
+      >
+        <img
+          loading="lazy"
+          src="../img/nature11.jpeg"
+          alt="Fine water"
+        />
+        <div class="caption">moody-potrait-21</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/nature9.jpeg"
+        data-caption="Water like a river over rocks"
+      >
+        <img
+          loading="lazy"
+          src="../img/nature9.jpeg"
+          alt="Water like a river over rocks"
+        />
+        <div class="caption">moody-potrait-22</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/nature6.jpeg"
+        data-caption="Calm lake with morning mist and reflection — peaceful moody landscape"
+      >
+        <img
+          loading="lazy"
+          src="../img/nature6.jpeg"
+          alt="Calm lake with morning mist and reflection"
+        />
+        <div class="caption">moody-potrait-23</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/baby.jpeg"
+        data-caption="Fine baby look"
+      >
+        <img
+          loading="lazy"
+          src="../img/baby.jpeg"
+          alt="Fine baby look"
+        />
+        <div class="caption">moody-potrait-24</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/baby9years.jpeg"
+        data-caption="A 9 yrs old girl smiling gracefully in the woods"
+      >
+        <img
+          loading="lazy"
+          src="../img/baby9years.jpeg"
+          alt="A 9 yrs old girl smiling gracefully in the wood"
+        />
+        <div class="caption">moody-potrait-25</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/babysleep.jpeg"
+        data-caption="Baby sleeping with calm smile — very cute"
+      >
+        <img
+          loading="lazy"
+          src="../img/babysleep.jpeg"
+          alt="Very cute baby"
+        />
+        <div class="caption">moody-potrait-26</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/babysmile.jpeg"
+        data-caption="Baby with very deep smiles"
+      >
+        <img
+          loading="lazy"
+          src="../img/babysmile.jpeg"
+          alt="Baby with very deep smiles"
+        />
+        <div class="caption">moody-potrait-27</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/babysmiles.jpeg"
+        data-caption="Laughing baby"
+      >
+        <img
+          loading="lazy"
+          src="../img/babysmiles.jpeg"
+          alt="Laughing baby"
+        />
+        <div class="caption">moody-potrait-28</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/moodygirl4.jpeg"
+        data-caption="Girl smiling deeply in front of a mirror"
+      >
+        <img
+          loading="lazy"
+          src="../img/moodygirl4.jpeg"
+          alt="Deep smile of a beauty"
+        />
+        <div class="caption">moody-potrait-29</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/moodyman1.jpeg"
+        data-caption="Moody man in the wood"
+      >
+        <img
+          loading="lazy"
+          src="../img/moodyman1.jpeg"
+          alt="Moody man in the woods"
+        />
+        <div class="caption">moody-potrait-30</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/moodyman3.jpeg"
+        data-caption="Moody man"
+      >
+        <img
+          loading="lazy"
+          src="../img/moodyman3.jpeg"
+          alt="Moody man"
+        />
+        <div class="caption">moody-potrait-31</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/moodygirl1.jpeg"
+        data-caption="Moody girl with head raised to the sky in front of waters"
+      >
+        <img
+          loading="lazy"
+          src="../img/moodygirl1.jpeg"
+          alt="Moody girl with head raised to the sky in front of waters"
+        />
+        <div class="caption">moody-potrait-32</div>
+      </div>
+
+      <div
+        class="card"
+        data-full="../img/naturerain.jpeg"
+        data-caption="Rain droplet falling to the ground"
+      >
+        <img
+          loading="lazy"
+          src="../img/naturerain.jpeg"
+          alt="Rain droplet falling to the ground"
+        />
+        <div class="caption">moody-potrait-33</div>
+      </div>
+    </div>
+
+    <!---------- Footer ---------->
+    <footer class="site-footer" role="contentinfo">
+      <div class="wrap footer-inner">
+        <div class="footer-left">
+          <div class="brand-footer">EchoCode</div>
+          <div class="copyright">
+            © <span id="yearFooter"></span> EchoCode
+          </div>
+          <div class="image-source">
+            Images sourced from
+            <a
+              href="https://unsplash.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Unsplash</a
+            >
+          </div>
+        </div>
+
+        <div class="footer-center">
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+          <div class="socials" aria-label="Social links">
+            <a href="#" aria-label="Instagram" rel="noopener noreferrer"
+              >Instagram</a
+            >
+            <a href="mailto:you@yourdomain.com" aria-label="Email">Email</a>
+          </div>
+        </div>
+
+        <div class="footer-right">
+          <form
+            id="footer-signup"
+            class="footer-signup"
+            aria-label="Join mailing list"
+          >
+            <label for="fs-email" class="sr-only">Email</label>
+            <input
+              id="fs-email"
+              name="email"
+              type="email"
+              placeholder="Your email (optional)"
+              aria-label="Your email"
+            />
+            <button type="submit" class="btn-signup">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="wrap footer-bottom" aria-hidden="true">
+        <small class="small-note"
+          >Crafted in light and shadow • Designed by EchoCode</small
+        >
+      </div>
+    </footer>
+
+    <!-- Lightbox (keep if you need it) -->
+    <div
+      id="lightboxModal"
+      class="lightbox-modal"
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Image preview"
+    >
+      <button id="lbClose" class="lb-close" aria-label="Close">✕</button>
+      <img id="lbImage" src="" alt="" />
+      <div id="lbCaption" class="lb-caption"></div>
+    </div>
+
+    <!-- Back-to-top -->
+    <button
+      id="back-to-top"
+      class="back-to-top"
+      aria-label="Back to top"
+      title="Back to top"
+    >
+      ↑
+    </button>
+     <script src="../script.js"></script>
+  </body>
+</html>

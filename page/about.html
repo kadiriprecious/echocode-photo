@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Front-End Demo</title>
+    <link rel="stylesheet" href="../style/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <img src="../img/logo.png" alt="Logo" class="logo" />
+
+      <!-- Desktop nav links -->
+      <div class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <!-- Hamburger icon -->
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <!-- Sidebar for small screens -->
+      <div class="sidebar" id="sidebar">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <!-- Right side overlay -->
+    <div class="overlay-bg"></div>
+    <!-- Header Section with Background Overlay -->
+    <header class="about-header">
+      <div class="overlay"></div>
+      <div class="header-content">
+        <h1>About Me</h1>
+        <p>
+          Capturing life's moments with depth, emotion, and cinematic artistry
+        </p>
+      </div>
+    </header>
+
+    <!--------- About Content Section -------->
+    <section class="about-content">
+      <div class="about-text">
+        <h2>Hello, I'm [Kadiri Precious]</h2>
+        <p>
+          I specialize in moody portrait and nature photography, capturing the
+          beauty, emotion, and storytelling behind every moment. From intimate
+          couples' sessions to breathtaking landscapes, my goal is to create
+          images that feel cinematic and timeless.
+        </p>
+
+        <p>
+          Photography has always been my way of connecting with people and
+          nature,finding the emotion in a glance, the story in a landscape, and
+          the depth in everyday moments. I believe every session is a chance to
+          tell a story, evoke feelings, and preserve memories in a style that is
+          uniquely moody and cinematic.
+        </p>
+
+        <p>
+          Whether it's a wedding, portrait session, or an exploration of
+          nature's beauty, I aim to craft images that resonate emotionally and
+          stand the test of time. Welcome to my world of moody storytelling
+          through photography.
+        </p>
+      </div>
+      <div class="about-image">
+        <img src="../img/moodygirl1.jpeg" alt="Portrait" />
+      </div>
+    </section>
+
+    <!------- Footer -------->
+    <footer class="site-footer" role="contentinfo">
+      <div class="wrap footer-inner">
+        <div class="footer-left">
+          <div class="brand-footer">EchoCode</div>
+          <div class="copyright">
+            © <span id="yearFooter"></span> EchoCode
+          </div>
+          <div class="image-source">
+            Images sourced from
+            <a
+              href="https://unsplash.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Unsplash</a
+            >
+          </div>
+        </div>
+
+        <div class="footer-center">
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+          <div class="socials" aria-label="Social links">
+            <a href="#" aria-label="Instagram" rel="noopener noreferrer"
+              >Instagram</a
+            >
+            <a href="mailto:you@yourdomain.com" aria-label="Email">Email</a>
+          </div>
+        </div>
+
+        <div class="footer-right">
+          <form
+            id="footer-signup"
+            class="footer-signup"
+            aria-label="Join mailing list"
+          >
+            <label for="fs-email" class="sr-only">Email</label>
+            <input
+              id="fs-email"
+              name="email"
+              type="email"
+              placeholder="Your email (optional)"
+              aria-label="Your email"
+            />
+            <button type="submit" class="btn-signup">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="wrap footer-bottom" aria-hidden="true">
+        <small class="small-note"
+          >Crafted in light and shadow • Designed by EchoCode</small
+        >
+      </div>
+    </footer>
+
+    <!-- Lightbox ------>
+    <div
+      id="lightboxModal"
+      class="lightbox-modal"
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Image preview"
+    >
+      <button id="lbClose" class="lb-close" aria-label="Close">✕</button>
+      <img id="lbImage" src="" alt="" />
+      <div id="lbCaption" class="lb-caption"></div>
+    </div>
+
+    <!-- Back-to-top -->
+    <button
+      id="back-to-top"
+      class="back-to-top"
+      aria-label="Back to top"
+      title="Back to top"
+    >
+      ↑
+    </button>
+     <script src="../script.js"></script>
+  </body>
+</html>
