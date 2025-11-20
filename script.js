@@ -53,7 +53,7 @@ document.addEventListener("DOMContentLoaded", function () {
           //  stagger delay based on index
           setTimeout(() => {
             entry.target.classList.add("show");
-          }, index * 140);
+          }, index * 90);
           observer.unobserve(entry.target);
         }
       });
